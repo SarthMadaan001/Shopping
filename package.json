@@ -1,0 +1,14 @@
+{
+  "name": "eshop-backend",
+  "version": "1.0.0",
+  "description": "Backend server for the E-SHOP frontend.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "dotenv": "^17.4.2",
+    "express": "^4.18.4",
+    "mysql2": "^3.11.5"
+  }
+}
